@@ -1,12 +1,16 @@
 # Pi-hole Allowlists
 
-Automatically maintained DNS allowlists for Pi-hole v6.
+Automatically and manually maintained DNS allowlists for Pi-hole v6.
 
 ## Available lists
 
 | List | Source | Subscription |
 | --- | --- | --- |
 | OpenAI / ChatGPT | [Official OpenAI network recommendations](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps) | [openai.txt](https://raw.githubusercontent.com/chrisgthb/pihole-allowlists/main/openai.txt) |
+
+| Apple services | Existing user-selected Pi-hole wildcard rules | [apple.txt](https://raw.githubusercontent.com/chrisgthb/pihole-allowlists/main/apple.txt) |
+
+The Apple list is manually maintained and covers the nine existing wildcard domains, including their parent domains. It is not updated by the OpenAI workflow.
 
 ## Installation
 
@@ -19,7 +23,7 @@ Requires Pi-hole v6 with subscribed allowlist and Adblock Plus rule support.
    https://raw.githubusercontent.com/chrisgthb/pihole-allowlists/main/openai.txt
    ```
 
-3. Set the comment to `OpenAI / ChatGPT`.
+3. Set the comment to `OpenAI / ChatGPT`, or `Apple services` when importing the Apple subscription URL from the table.
 4. Select **Add allowlist**, not Add blocklist.
 5. Assign the appropriate client groups if needed.
 6. Run **Tools → Update Gravity** and verify that the list was successfully imported.
@@ -49,4 +53,4 @@ Allowlisting bypasses DNS blocking for matching domains, including third-party s
 
 ## Disclaimer
 
-This is an independently maintained repository, not an official OpenAI or Pi-hole project. The official OpenAI article is the sole source of domain entries. Automatic updates are subject to source availability, validation and GitHub Actions scheduling.
+This is an independently maintained repository, not an official OpenAI or Pi-hole project. The official OpenAI article is the sole source of entries in the OpenAI list. The Apple list is user-selected and is not an official Apple allowlist. Automatic updates are subject to source availability, validation and GitHub Actions scheduling.
