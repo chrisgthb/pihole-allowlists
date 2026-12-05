@@ -1,0 +1,11 @@
+# Apple services - manually maintained
+# Migrated from existing Pi-hole wildcard allow rules
+@@||aaplimg.com^
+@@||apple-cloudkit.com^
+@@||apple-dns.net^
+@@||apple-livephotoskit.com^
+@@||apple.com^
+@@||apple.news^
+@@||cdn-apple.com^
+@@||icloud-content.com^
+@@||mzstatic.com^
